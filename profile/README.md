@@ -1,6 +1,6 @@
 ![onion](9F8FFFD5-251C-452D-B841-AE7FA47D72B7-photo-8239981B-D602-42B7-8204-ED1B1714F7B8.jpg)
 
-Software that works.
+software that works
 
 Our products are layers. Each layer does one job well. Install the ones you need and leave the rest.
 
