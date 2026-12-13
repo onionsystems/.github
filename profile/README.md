@@ -2,15 +2,15 @@
 
 Building local software that actually helps people get things done.
 
-We build small, focused tools called layers. Each one handles a specific task, and you can install only the ones you find useful.
+Our products are layers. Each layer does one job well. Install the ones you need and leave the rest.
 
 ## Planned layers
 
-- **Onion Core** is the central hub for installing, updating, launching, and customizing layers, with quick launches for the tools you use most.
-- **Onion Type** lets you type quickly while looking at paper or another source instead of the screen, and corrects errors based on what you intended to write.
-- **Onion Kill** closes any app instantly with a single button, including Windows itself.
-- **Onion Talk** is a local conversation partner for language practice, beginning with French.
-- **Onion Notes** converts audio recorded on your device into clean, readable text.
-- **Onion Transfer** lets you drag content from the web directly into the places and apps where you need it, without downloading it first. It also simplifies transfers between your phone and PC.
+- **Onion Core** is the hub. Install, update, launch, and customize your layers from one place, with quick launches for the tools you use most.
+- **Onion Type** lets you type fast while looking at paper or another source, not the screen. It fixes mistakes based on what you meant.
+- **Onion Kill** kills any app instantly with one button, including Windows itself.
+- **Onion Talk** is a local conversation partner for practicing a language, starting with French.
+- **Onion Notes** turns audio recorded on your device into clean text.
+- **Onion Transfer** lets you drag things from the web straight into the places and apps where you need them, with no download first. It also makes phone to PC transfers simple.
 
-These products are currently in development and have not been released yet.
+Still in development. Nothing is released yet.
