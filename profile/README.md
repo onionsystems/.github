@@ -1,8 +1,8 @@
-![onion](onion-banner.png)
+![onion](https://github.com/onionsystems/.github/raw/main/profile/onion-banner.png)
 
-# onion systems
+# onion
 
-Building local software that actually helps people get things done.
+Software that works.
 
 Our products are layers. Each layer does one job well. Install the ones you need and leave the rest.
 
