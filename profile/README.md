@@ -17,4 +17,4 @@ Our products are layers. Each layer does one job well. Install the ones you need
 
 Still in development. Nothing is released yet.
 
-*— Adam Damaj*
+Made with tears by Adam Damaj
