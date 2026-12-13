@@ -9,7 +9,7 @@ Our products are layers. Each layer does one job well. Install the ones you need
 - **Onion Core** is the hub. Install, update, launch, and customize your layers from one place, with quick launches for the tools you use most.
 - **Onion Type** lets you type fast while looking at paper or another source, not the screen. It fixes mistakes based on what you meant.
 - **Onion Kill** kills any app instantly with one button, including Windows itself.
-- **Onion Talk** is a local conversation partner for practicing a language, starting with French.
+- **Onion Talk** is local dictation. Speak and get clean, accurate text.
 - **Onion Notes** turns audio recorded on your device into clean text.
 - **Onion Transfer** lets you drag things from the web straight into the places and apps where you need them, with no download first. It also makes phone to PC transfers simple.
 
