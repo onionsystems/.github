@@ -1,4 +1,4 @@
-![onion](https://github.com/onionsystems/.github/raw/main/profile/onion-banner.png)
+![onion](https://raw.githubusercontent.com/onionsystems/.github/refs/heads/main/profile/onion-banner.png)
 
 # onion
 
