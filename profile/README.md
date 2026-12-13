@@ -1,3 +1,5 @@
+![onion](onion-banner.png)
+
 # onion systems
 
 Building local software that actually helps people get things done.
@@ -6,11 +8,13 @@ Our products are layers. Each layer does one job well. Install the ones you need
 
 ## Planned layers
 
-- **Onion Core** is the hub. Install, update, launch, and customize your layers from one place, with quick launches for the tools you use most.
-- **Onion Type** lets you type fast while looking at paper or another source, not the screen. It fixes mistakes based on what you meant.
-- **Onion Kill** kills any app instantly with one button, including Windows itself.
-- **Onion Talk** is local dictation. Speak and get clean, accurate text.
-- **Onion Notes** turns audio recorded on your device into clean text.
-- **Onion Transfer** lets you drag things from the web straight into the places and apps where you need them, with no download first. It also makes phone to PC transfers simple.
+| Layer | What it does |
+| --- | --- |
+| **Onion Core** | The hub. Install, update, launch, and customize your layers from one place, with quick launches for the tools you use most. |
+| **Onion Type** | Type fast while looking at paper or another source, not the screen. It fixes mistakes based on what you meant. |
+| **Onion Kill** | Kills any app instantly with one button, including Windows itself. |
+| **Onion Talk** | Local dictation. Speak and get clean, accurate text. |
+| **Onion Notes** | Turns audio recorded on your device into clean text. |
+| **Onion Transfer** | Drag things from the web straight into the places and apps where you need them, with no download first. It also makes phone to PC transfers simple. |
 
 Still in development. Nothing is released yet.
