@@ -16,3 +16,5 @@ Our products are layers. Each layer does one job well. Install the ones you need
 | **Onion Transfer** | Drag things from the web straight into the places and apps where you need them, with no download first. It also makes phone to PC transfers simple. |
 
 Still in development. Nothing is released yet.
+
+*— Adam Damaj*
